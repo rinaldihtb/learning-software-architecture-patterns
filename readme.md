@@ -1,10 +1,22 @@
+<div align="center">
+
 # Learning Software Architecture Patterns
 
-A collection of structured notes for learning, reviewing, and comparing software architecture patterns.
+Structured notes for learning, reviewing, and comparing software architecture patterns.
 
-## Purpose
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](./LICENSE)
+[![Made with Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](https://www.markdownguide.org/)
+[![Status: Learning](https://img.shields.io/badge/Status-Learning-blue.svg)](#current-readings)
 
-This project explains architecture patterns through the same practical questions:
+</div>
+
+---
+
+## About this project
+
+This repository contains structured learning notes that explain how software architecture patterns work, the problems they address, and the trade-offs they introduce.
+
+Each chapter answers five practical questions:
 
 1. What problem does the pattern solve?
 2. How is the system organized?
@@ -14,17 +26,35 @@ This project explains architecture patterns through the same practical questions
 
 Using a consistent structure makes different patterns easier to study and compare.
 
-## Project contents
-
-Each chapter introduces one architecture pattern, explains its components and rules, demonstrates its runtime flow with a concrete example, and evaluates its practical advantages and limitations.
-
-For the required chapter structure, writing standards, reusable template, and review checklist, see the [chapter formatting guide](./Formatted.md).
-
 ## Current readings
 
-1. [Layered architecture](./04.%20Layered%20Architecture.md)
-2. [Model-View-Controller architecture](./05.%20Model-View-Controller%20Architecture.md)
+| No. | Architecture pattern | Status |
+|---:|---|:---:|
+| 04 | [Layered architecture](./04.%20Layered%20Architecture.md) | Complete |
+| 05 | [Model-View-Controller architecture](./05.%20Model-View-Controller%20Architecture.md) | Complete |
+
+## Learning approach
+
+Each chapter follows the same learning path:
+
+```text
+Context → Structure → Flow → Rules → Example → Trade-offs → Summary
+```
+
+A chapter introduces the pattern, defines its components and constraints, follows a concrete runtime workflow, and evaluates when the pattern is or is not a suitable choice.
+
+## Documentation guide
+
+The [chapter formatting guide](./formatted.md) contains the:
+
+- required chapter structure;
+- reusable chapter template;
+- writing and naming standards;
+- diagram and code-formatting rules; and
+- completion review checklist.
 
 ## License
 
-This work is licensed under the [Creative Commons Attribution 4.0 International License](./LICENSE). You may share and adapt the material as long as you provide appropriate attribution, link to the license, and indicate whether changes were made.
+This work is licensed under the [Creative Commons Attribution 4.0 International License](./LICENSE).
+
+You may share and adapt the material as long as you provide appropriate attribution, link to the license, and indicate whether changes were made.
