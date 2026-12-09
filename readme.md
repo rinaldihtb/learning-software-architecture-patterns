@@ -32,6 +32,9 @@ Using a consistent structure makes different patterns easier to study and compar
 |---:|---|:---:|
 | 04 | [Layered architecture](./04.%20Layered%20Architecture.md) | Complete |
 | 05 | [Model-View-Controller architecture](./05.%20Model-View-Controller%20Architecture.md) | Complete |
+| 06 | [Hexagonal architecture](./06.%20Hexagonal%20Architecture.md) | Complete |
+| 07 | [Microkernel architecture](./07.%20Microkernel%20Architecture.md) | Complete |
+| 08 | [Client-server architecture](./08.%20Client%20Server%20Architecture.md) | Complete |
 
 ## Learning approach
 
