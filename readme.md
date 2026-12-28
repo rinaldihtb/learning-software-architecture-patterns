@@ -35,6 +35,7 @@ Using a consistent structure makes different patterns easier to study and compar
 | 06 | [Hexagonal architecture](./06.%20Hexagonal%20Architecture.md) | Complete |
 | 07 | [Microkernel architecture](./07.%20Microkernel%20Architecture.md) | Complete |
 | 08 | [Client-server architecture](./08.%20Client%20Server%20Architecture.md) | Complete |
+| 09 | [Master-slave architecture](./09.%20Master-Slave%20Architecture.md) | Complete |
 
 ## Learning approach
 
