@@ -39,6 +39,7 @@ Using a consistent structure makes different patterns easier to study and compar
 | 10 | [Peer-to-peer architecture](./10.%20Peer-to-Peer%20Architecture.md) | Complete |
 | 11 | [Microservices architecture](./11.%20Microservices%20Architecture.md) | Complete |
 | 12 | [Event-driven architecture](./12.%20Event-Driven%20Architecture.md) | Complete |
+| 13 | [Pipeline architecture](./13.%20Pipeline%20Architecture.md) | Complete |
 
 ## Learning approach
 
