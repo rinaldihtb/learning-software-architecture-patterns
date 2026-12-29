@@ -36,6 +36,7 @@ Using a consistent structure makes different patterns easier to study and compar
 | 07 | [Microkernel architecture](./07.%20Microkernel%20Architecture.md) | Complete |
 | 08 | [Client-server architecture](./08.%20Client%20Server%20Architecture.md) | Complete |
 | 09 | [Master-slave architecture](./09.%20Master-Slave%20Architecture.md) | Complete |
+| 10 | [Peer-to-peer architecture](./10.%20Peer-to-Peer%20Architecture.md) | Complete |
 
 ## Learning approach
 
